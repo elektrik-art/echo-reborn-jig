@@ -87,3 +87,13 @@ This community fixture is a mechanical/electrical accessory. It was designed and
 References: [echo-dot-assist: Echo Dot 5 hardware and contact orientation](https://github.com/Gamer92000/echo-dot-assist/blob/main/devices/cannoli/README.md) and [orientation clarification](https://github.com/Gamer92000/echo-dot-assist/issues/295).
 
 The illustrations are explanatory schematics, not manufacturing drawings. Use the STL and verify physical dimensions before use.
+
+
+## Author and license
+
+Created by **elektrik-art** (ECHO REBORN), 2026.
+
+The original JIG design and documentation are licensed under
+[Creative Commons Attribution 4.0 International](LICENSE).
+
+Third-party materials and trademarks are excluded from this license.
